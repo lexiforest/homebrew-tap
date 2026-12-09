@@ -1,30 +1,30 @@
 class CurlImpersonate < Formula
   desc "Curl build that impersonates browser TLS/HTTP fingerprints"
   homepage "https://github.com/lexiforest/curl-impersonate"
-  version "2.3.1"
+  version "2.4.2"
   license "MIT"
 
   depends_on "ca-certificates"
 
   on_macos do
     on_arm do
-      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.1/curl-impersonate-v2.3.1.arm64-macos.tar.gz"
-      sha256 "0c7224fe24f576c7617ec177630ccfd09adf0278a22b21f0ff07d48db77d9b58"
+      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.arm64-macos.tar.gz"
+      sha256 "9ee558d645486781105c97195bb261540339f40b2275fdb416b29718f537f6ee"
     end
     on_intel do
-      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.1/curl-impersonate-v2.3.1.x86_64-macos.tar.gz"
-      sha256 "3a13ed40f7fb65b5d40aa037102a565fc0f38d32277d602e8f3d1a10774423f6"
+      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.x86_64-macos.tar.gz"
+      sha256 "02d96d9a5ffd6f0a62431a9a69add5183a640eb90405064f8eb85f9f534cb5c0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.1/curl-impersonate-v2.3.1.aarch64-linux-gnu.tar.gz"
-      sha256 "9a8009cc87d950374a85645b771e422e855fc070f3ab099ba7ab944755cd54c3"
+      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.aarch64-linux-gnu.tar.gz"
+      sha256 "edcb1cb8d218a7ed64bd23d6b769e6a1102d4bc8c15d6afac5b946261e0a339c"
     end
     on_intel do
-      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.1/curl-impersonate-v2.3.1.x86_64-linux-gnu.tar.gz"
-      sha256 "0d8551cc1620be3c40c6f42d0b46c7077e0fe2a1a28a69d659e49e4f412cd0a0"
+      url "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.x86_64-linux-gnu.tar.gz"
+      sha256 "e188d0f777afe0f084371d51363fc5afa75d4131855b4cd465ff2ac5712829c3"
     end
   end
 
